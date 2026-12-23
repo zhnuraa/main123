@@ -1,0 +1,113 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #242c37;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+h1 { margin-top: 0; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+
+.stats, .filters, form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+  align-items: flex-end;
+}
+
+.stats div {
+  flex: 1;
+  min-width: 150px;
+  background: #edf5fc;
+  border-radius: 5px;
+  padding: 14px;
+}
+
+.stats span, label {
+  font-size: 14px;
+  display: block;
+}
+
+.stats strong {
+  display: block;
+  font-size: 24px;
+  margin-top: 4px;
+}
+
+form {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+form h2 { width: 100%; }
+label { flex: 1; min-width: 120px; }
+label.wide { flex: 2; min-width: 180px; }
+
+input, select, button {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  border: 1px solid #b7bdc5;
+  margin-top: 4px;
+}
+
+button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled { opacity: 0.5; cursor: default; }
+#cancel, #close-details { background: #64748b; }
+#message { min-height: 20px; color: #266e32; }
+#message.error { color: #b91c1c; }
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+th { background: #eee; }
+td:last-child { min-width: 170px; }
+td button { margin: 2px; padding: 6px; }
+td button:last-child { background: #b91c1c; }
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+#details-panel {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+#details-panel label { display: inline-block; margin-right: 8px; }

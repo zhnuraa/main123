@@ -1,0 +1,168 @@
+[2026-12-17T13:32:54.680Z] GET / 200 19ms
+[2026-12-17T13:32:54.704Z] GET /style.css 200 8ms
+[2026-12-17T13:32:54.706Z] GET /app.js 200 9ms
+[2026-12-17T13:32:54.730Z] GET /api/workouts 200 7ms
+[2026-12-17T13:32:54.829Z] GET /favicon.ico 404 0ms
+[2026-12-17T13:34:11.711Z] POST /api/workouts 201 13ms
+[2026-12-17T13:34:11.719Z] GET /api/workouts 200 4ms
+[2026-12-17T13:37:50.389Z] GET / 200 6ms
+[2026-12-17T13:37:50.411Z] GET /style.css 200 5ms
+[2026-12-17T13:37:50.414Z] GET /app.js 200 7ms
+[2026-12-17T13:37:50.427Z] GET /api/workouts 200 7ms
+[2026-12-17T13:54:58.020Z] GET / 200 14ms
+[2026-12-17T13:54:58.042Z] GET /style.css 200 7ms
+[2026-12-17T13:54:58.040Z] GET /app.js 200 3ms
+[2026-12-17T13:54:58.060Z] GET /api/workouts 200 4ms
+[2026-12-17T13:55:36.347Z] GET /api/workouts?type=cardio 200 4ms
+[2026-12-17T13:55:37.922Z] GET /api/workouts?type=yoga 200 2ms
+[2026-12-17T13:55:55.487Z] POST /api/workouts 201 6ms
+[2026-12-17T13:55:55.495Z] GET /api/workouts?type=yoga 200 4ms
+[2026-12-17T13:56:07.471Z] GET /api/workouts 200 2ms
+[2026-12-19T10:07:08.302Z] GET / 200 32ms
+[2026-12-19T10:07:08.363Z] GET /app.js 200 24ms
+[2026-12-19T10:07:08.369Z] GET /style.css 200 37ms
+[2026-12-19T10:07:08.415Z] GET /api/workouts 200 18ms
+[2026-12-19T10:07:51.864Z] POST /api/workouts 201 26ms
+[2026-12-19T10:07:51.882Z] GET /api/workouts 200 13ms
+[2026-12-19T10:08:08.151Z] POST /api/workouts 400 1ms
+[2026-12-19T10:08:10.764Z] POST /api/workouts 400 1ms
+[2026-12-23T04:59:10.965Z] GET / 200 14ms 96955afa-293d-41bd-ad75-a5fee1de7ed0
+[2026-12-23T04:59:10.988Z] GET /style.css 200 4ms 3d742214-ff7a-4560-9e2d-0f47dac075e9
+[2026-12-23T04:59:10.995Z] GET /app.js 200 2ms 9b926dd1-e031-4a5d-bc87-acc0c24ebf40
+[2026-12-23T04:59:11.010Z] GET /api/workouts 200 10ms 672fad9f-01d3-4299-a792-aef3fc408813
+[2026-12-23T04:59:11.024Z] GET /api/workouts?type=CARDIO&search=run&sort=durationMin&order=desc&page=1&limit=2 200 6ms abdd2eb1-dcbe-465d-ab48-94895bee38c3
+[2026-12-23T04:59:11.031Z] GET /api/workouts?sort=calories&order=desc&page=2&limit=3 200 3ms 8ad66b3f-4114-439a-9c07-a82d52061e15
+[2026-12-23T04:59:11.043Z] GET /api/workouts?search=nonexistent 200 4ms 0a334953-20ca-455d-b8ea-5baa42c33aa7
+[2026-12-23T04:59:11.048Z] GET /api/workouts?page=0 400 1ms a5100280-0c9e-4481-8da5-ea776f4ab2de
+[2026-12-23T04:59:11.055Z] GET /api/workouts?limit=-2 400 2ms c29308a4-e6b2-45b3-a35c-96d3c12dae12
+[2026-12-23T04:59:11.060Z] GET /api/workouts?sort=price 400 1ms b7f960b2-c8c8-48e5-8a20-2c4868046396
+[2026-12-23T04:59:11.065Z] GET /api/workouts?order=up 400 1ms 314a0e2a-fa50-4a97-874d-881f7288b088
+[2026-12-23T04:59:11.071Z] GET /api/workouts?type=invalid 400 2ms fffbfc97-0d98-4f05-82b1-7909bbc0de0e
+[2026-12-23T04:59:11.076Z] GET /api/workouts?page=1.5 400 2ms 4aa0ca36-456b-4e9f-8b3e-a28170bd58f8
+[2026-12-23T04:59:11.081Z] GET /api/workouts?search=a&search=b 400 2ms 891d9d41-af74-40ae-a890-d4350061c505
+[2026-12-23T04:59:11.084Z] GET /api/workouts?unknown=1 400 1ms 78c4c9bf-87bd-4db9-80f2-f5a3b26fe2da
+[2026-12-23T04:59:11.091Z] GET /api/workouts/w-101 200 3ms 6090affa-7678-4a2c-948c-2a52be2b6a41
+[2026-12-23T04:59:11.098Z] GET /api/workouts/missing 404 4ms b1167450-4777-45e3-b0e1-5be3b47dbbe7
+[2026-12-23T04:59:11.104Z] GET /api/nonexistent 404 2ms b66f07fa-d89d-4cdb-8dc8-211b482dca1a
+[2026-12-23T04:59:11.108Z] DELETE /api/workouts 405 1ms 5a39e396-975d-41fe-a9ac-063cdd614368
+[2026-12-23T04:59:11.112Z] POST /api/workouts/stats 405 1ms 2fbf9018-a6ad-477b-a1ff-c9bd321601cd
+[2026-12-23T04:59:11.118Z] GET /api/workouts/stats 200 2ms 986f7e37-d7ae-4d7c-aea5-2fb8ba49b6d6
+[2026-12-23T04:59:11.186Z] POST /api/workouts 400 48ms eca81815-44b0-4d54-bb2a-47c2f695044b
+[2026-12-23T04:59:11.191Z] POST /api/workouts 400 1ms 4bbc702c-4d7f-4bda-86c6-98d87b4b333c
+[2026-12-23T04:59:11.194Z] POST /api/workouts 400 1ms 30b8b89c-b953-4cc4-bed9-2c6c4c55317a
+[2026-12-23T04:59:11.197Z] POST /api/workouts 400 0ms f275b73f-559d-4a07-bf33-ee70967e0773
+[2026-12-23T04:59:11.200Z] POST /api/workouts 400 1ms 3a8655d3-496c-480a-9d50-c7c0f4e20c00
+[2026-12-23T04:59:11.205Z] POST /api/workouts 400 1ms 7b64982c-8ae0-4d27-af16-51028ef3bbde
+[2026-12-23T04:59:11.216Z] POST /api/workouts 201 8ms 96840cfe-84ca-4125-b655-5b210c909c02
+[2026-12-23T04:59:11.221Z] GET /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 200 3ms cadbcf35-c374-4ef1-9a1d-3972694abf24
+[2026-12-23T04:59:11.225Z] PUT /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 400 1ms 4edb6664-1ee2-448d-88ee-f15a62fe6a13
+[2026-12-23T04:59:11.228Z] PATCH /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 400 1ms 8dfb5058-87e7-40d3-9d7f-7205ed0aa387
+[2026-12-23T04:59:11.231Z] PATCH /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 400 1ms 9ab80da4-19b1-4256-833f-a1681e2e8afc
+[2026-12-23T04:59:11.234Z] PATCH /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 400 0ms bb0a15de-6658-41b4-ac72-7c0db9634b2b
+[2026-12-23T04:59:11.246Z] PUT /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 200 9ms 9eeda726-04fb-4bf1-92f9-c307c75db37c
+[2026-12-23T04:59:11.259Z] PATCH /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 200 10ms 04119574-022d-41f2-8384-7941cdb022af
+[2026-12-23T04:59:11.266Z] POST /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae/repeat 409 3ms cffa8768-8b44-45d6-b2d1-5503bf7ed41a
+[2026-12-23T04:59:11.277Z] POST /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae/repeat 201 8ms 4809b233-dc21-4111-b6b4-42ef1565304f
+[2026-12-23T04:59:11.295Z] GET /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 200 3ms 21bba054-ebfd-4eb1-924d-f9b03c48930b
+[2026-12-23T04:59:11.300Z] GET /api/workouts/bf0cfb3c-d9c0-47cf-b48d-4ebf45fe7dac 200 2ms 556662d5-85b6-4100-ba8c-707a9939df7f
+[2026-12-23T04:59:11.311Z] DELETE /api/workouts/bf0cfb3c-d9c0-47cf-b48d-4ebf45fe7dac 204 9ms 88e31c92-39de-42e0-b7da-c6b8d8b4abb2
+[2026-12-23T04:59:11.320Z] DELETE /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 204 6ms 4cbea13d-8766-446d-881e-8beefab3f2b1
+[2026-12-23T04:59:11.329Z] GET /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 404 4ms 2d366ebc-61a0-4af1-bc48-40903db776a5
+[2026-12-23T04:59:11.334Z] PUT /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 404 2ms 18e6f7b1-db87-42ac-b9e5-4f7350605c23
+[2026-12-23T04:59:11.343Z] PATCH /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 404 3ms 8f1c2194-dcb4-4a0d-87ae-2b38b05844eb
+[2026-12-23T04:59:11.350Z] DELETE /api/workouts/c64d6eb1-52f7-4f09-bb63-0e7b6fd740ae 404 3ms 0079d82f-1f11-4727-9a88-222fc25d1d72
+[2026-12-23T04:59:11.373Z] POST /api/workouts 500 15ms e07bee48-33ea-48de-8692-76888fd3c030
+[2026-12-23T04:59:11.405Z] POST /api/workouts 201 46ms 99164875-585a-400c-ab92-e978d6065f53
+[2026-12-23T05:01:00.227Z] GET /api/workouts 200 12ms f2978607-bdd5-4c08-a2d8-8f0e0b66f47f
+[2026-12-23T05:01:00.248Z] GET /api/workouts?type=CARDIO&search=run&sort=durationMin&order=desc&page=1&limit=2 200 2ms 3041ae64-1f90-418c-ad54-cc110263bfc5
+[2026-12-23T05:01:00.263Z] GET /api/workouts?sort=calories&order=desc&page=2&limit=3 200 4ms 502bc560-a65a-4cdb-bd0e-b46b6d0b8c1b
+[2026-12-23T05:01:00.270Z] GET /api/workouts?search=nonexistent 200 3ms 31af1f0d-d2b0-401b-b6c3-d19ccccbc7cb
+[2026-12-23T05:01:00.279Z] GET /api/workouts?page=0 400 4ms c67d73af-5c79-4154-aa6a-71a733ede81f
+[2026-12-23T05:01:00.289Z] GET /api/workouts?limit=-2 400 2ms efe58d83-2962-40ce-8eb0-94420225b11a
+[2026-12-23T05:01:00.294Z] GET /api/workouts?sort=price 400 2ms 95ddbfd9-25ed-40d9-9c9b-e9d4e203fe0c
+[2026-12-23T05:01:00.304Z] GET /api/workouts?order=up 400 1ms 2573ec27-6e2a-4dcb-9a0c-f1d385d4eacd
+[2026-12-23T05:01:00.324Z] GET /api/workouts?type=invalid 400 1ms ec083178-48db-40ea-90d8-15699b8d40b7
+[2026-12-23T05:01:00.341Z] GET /api/workouts?page=1.5 400 2ms 0bab01ed-1bdc-427a-b9e8-57eb94edce36
+[2026-12-23T05:01:00.346Z] GET /api/workouts?search=a&search=b 400 1ms 32b2cf38-1966-47d9-a1e3-bc505d76f9f7
+[2026-12-23T05:01:00.355Z] GET /api/workouts?unknown=1 400 1ms d4fcc72c-a8dc-49e4-81a9-cf2231aba1b3
+[2026-12-23T05:01:00.359Z] GET /api/workouts/w-101 200 2ms 69631727-4661-4b87-b6f4-b3d076f0d224
+[2026-12-23T05:01:00.363Z] GET /api/workouts/missing 404 2ms 3fd1e67d-9e18-4df8-9936-5a0b8582a775
+[2026-12-23T05:01:00.373Z] GET /api/nonexistent 404 2ms 2e02e356-7c1e-4067-aab4-ef163a969bac
+[2026-12-23T05:01:00.391Z] DELETE /api/workouts 405 1ms 7e8ef546-bd6a-422e-90a4-cf90d4074599
+[2026-12-23T05:01:00.407Z] POST /api/workouts/stats 405 1ms ec68c467-8e48-4125-82ab-6fa58ba37fe1
+[2026-12-23T05:01:00.422Z] GET /api/workouts/stats 200 2ms 4f5da0d9-b820-4f12-b47f-16d60d6808b8
+[2026-12-23T05:01:00.469Z] POST /api/workouts 400 28ms 9b747eb7-f740-47d9-ac78-56f63ab8539f
+[2026-12-23T05:01:00.475Z] POST /api/workouts 400 2ms 9b01cff8-dbdc-431a-b26e-fe197dac16b7
+[2026-12-23T05:01:00.490Z] POST /api/workouts 400 2ms 89509c30-02fd-43cf-bd12-35f721a71612
+[2026-12-23T05:01:00.504Z] POST /api/workouts 400 1ms de1ce79e-035b-4dd8-8f70-cc3b9b4e9db1
+[2026-12-23T05:01:00.523Z] POST /api/workouts 400 1ms 603458cf-f397-405e-9931-5aebab50bf51
+[2026-12-23T05:01:00.540Z] POST /api/workouts 400 1ms 1511b087-09c2-406a-a6e1-03029e4410c4
+[2026-12-23T05:01:00.562Z] POST /api/workouts 201 6ms 53489ebf-bcf8-4409-ab30-e34d31b6d329
+[2026-12-23T05:01:00.567Z] GET /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 200 3ms e8f5fb7c-f50d-4412-b7ec-dfab00d3400d
+[2026-12-23T05:01:00.573Z] PUT /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 400 2ms b45ba62c-d029-4ade-ad10-acdfde30b431
+[2026-12-23T05:01:00.579Z] PATCH /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 400 1ms 970cc5fc-9888-4382-b73d-c9a148e016ea
+[2026-12-23T05:01:00.596Z] PATCH /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 400 1ms ee37513d-4c1c-4355-80c4-6c7cf93c32ef
+[2026-12-23T05:01:00.611Z] PATCH /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 400 1ms 5d004c74-0c50-4365-a031-5456ad4a4a4c
+[2026-12-23T05:01:00.630Z] PUT /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 200 6ms 191a86e9-c6f3-4d7a-b8ed-ace19dd2a2ed
+[2026-12-23T05:01:00.638Z] PATCH /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 200 6ms 46eed6af-a8d3-49b8-bd1f-e380d1594e41
+[2026-12-23T05:01:00.646Z] POST /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe/repeat 409 4ms c15f99eb-b809-4c51-9b53-eef618b6f77c
+[2026-12-23T05:01:00.653Z] POST /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe/repeat 201 5ms dacff0b5-f040-4c0a-8f5b-8e76eb184f87
+[2026-12-23T05:01:01.097Z] GET /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 200 13ms f6b15b4a-db5b-4c75-a0a3-33fb484d211e
+[2026-12-23T05:01:01.104Z] GET /api/workouts/b67d78f1-919e-4388-9004-75d813279dbd 200 5ms 14a0eaad-49d9-4ac5-b960-4931bef82c00
+[2026-12-23T05:01:01.121Z] DELETE /api/workouts/b67d78f1-919e-4388-9004-75d813279dbd 204 8ms 1a513703-ed8d-4706-a83b-b6ee067fc02c
+[2026-12-23T05:01:01.131Z] DELETE /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 204 8ms 1283359e-b7f5-4d65-af13-f43aa502fbcb
+[2026-12-23T05:01:01.143Z] GET /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 404 3ms edaf6fe5-e4f2-4431-acb8-cf44d045c7da
+[2026-12-23T05:01:01.176Z] PUT /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 404 31ms 45a6e60b-8b83-4980-a4a2-f941f8e9df1b
+[2026-12-23T05:01:01.192Z] PATCH /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 404 4ms ac3fe9b9-bc40-41c2-a8e0-1607d6e16d82
+[2026-12-23T05:01:01.195Z] DELETE /api/workouts/84c725b2-7a5e-4a9f-a606-a238d2dec6fe 404 2ms 8c205550-51b1-412e-a3da-daa2abf38fcd
+[2026-12-23T05:01:01.210Z] POST /api/workouts 201 9ms 57780914-9951-4535-9396-2a4c1547ba5f
+[2026-12-23T05:01:01.216Z] POST /api/workouts 201 14ms 14901c7f-d117-4d1e-994b-41560c01cc40
+[2026-12-23T05:01:01.221Z] POST /api/workouts 201 19ms a7684701-5039-4879-9e00-21e420bbf876
+[2026-12-23T05:01:01.227Z] POST /api/workouts 201 24ms 1afc959a-13eb-48ed-97e4-ab915d55c21a
+[2026-12-23T05:01:01.232Z] POST /api/workouts 201 29ms 87ad9cc2-1a46-465f-96c5-912d3167beea
+[2026-12-23T05:01:01.243Z] DELETE /api/workouts/fc5f8e4f-42e3-482d-99d9-84698971df00 204 7ms 411c2df0-4c30-47c8-bf8b-c2f598a002a0
+[2026-12-23T05:01:01.263Z] DELETE /api/workouts/c19b2a63-85df-4c27-b85c-1e7259a10010 204 8ms 0f59649a-d943-4d56-bbb5-058b1c0d2f9e
+[2026-12-23T05:01:01.278Z] DELETE /api/workouts/c643b74c-9e98-49bc-846a-dd802b5068a3 204 5ms eff320e5-0337-4cc9-ba12-e600dc174828
+[2026-12-23T05:01:01.296Z] DELETE /api/workouts/de526ec3-e1d7-4a9d-b587-4f9ea269ff0d 204 8ms 2cd10f41-ce1a-4d23-b88f-b42afc108887
+[2026-12-23T05:01:01.305Z] DELETE /api/workouts/d141dbe5-8860-442b-9cc8-083a0157b211 204 7ms aca90727-65cd-45dd-ad29-505c1ce48e3f
+[2026-12-23T05:01:01.331Z] GET /api/workouts 500 4ms 815c7b17-4fc1-45a5-9fc8-e1114fd2e9aa
+[2026-12-23T05:01:01.343Z] GET /api/workouts/stats 200 3ms 9630eb83-bb78-42bd-b1b7-c08d926b28b6
+[2026-12-23T05:01:03.374Z] GET / 200 23ms f61ec53c-6ed3-4c9a-a4f5-a75d13661a10
+[2026-12-23T05:01:03.434Z] GET /style.css 200 7ms d8dcf1af-1a54-4ced-adf8-79668621dbbc
+[2026-12-23T05:01:03.445Z] GET /app.js 200 14ms fece1f54-b414-4c1c-8843-e41fe9cb8827
+[2026-12-23T05:01:03.518Z] GET /api/workouts/stats 200 15ms bbd6aae5-4e34-447e-8eed-1262636ccdc8
+[2026-12-23T05:01:03.585Z] GET /favicon.ico 404 2ms 1c8575e3-6bab-4357-87ff-61888a2b201f
+[2026-12-23T05:01:03.595Z] GET /api/workouts?search=&type=&sort=date&order=asc&page=1&limit=5 200 9ms 115d30d7-3782-44f6-b857-7801c7b689a1
+[2026-12-23T05:01:04.993Z] GET /api/workouts?search=&type=&sort=date&order=asc&page=2&limit=5 200 4ms 2ea3fedb-3dfb-4e4e-854c-29da69746b56
+[2026-12-23T05:01:05.051Z] GET /api/workouts?search=&type=&sort=date&order=asc&page=1&limit=5 304 3ms 475af7b4-ade3-47bb-a56a-85b9fce0f636
+[2026-12-23T05:01:05.094Z] GET /api/workouts?search=&type=cardio&sort=date&order=asc&page=1&limit=5 200 5ms 4d6bfe7b-d957-474b-aa44-cbe50da52569
+[2026-12-23T05:01:05.149Z] GET /api/workouts?search=run&type=cardio&sort=date&order=asc&page=1&limit=5 200 4ms 2efb9118-37f7-40ba-8f8d-1d901f92fea0
+[2026-12-23T05:01:05.172Z] GET /api/workouts?search=run&type=cardio&sort=durationMin&order=asc&page=1&limit=5 200 4ms 70cc6ba7-1c8f-4df2-92a7-4a789cd0da11
+[2026-12-23T05:01:05.185Z] GET /api/workouts?search=run&type=cardio&sort=durationMin&order=desc&page=1&limit=5 200 3ms a440e543-6f0d-4917-a708-48e636097c94
+[2026-12-23T05:01:05.300Z] GET /api/workouts?search=impossible+query&type=cardio&sort=durationMin&order=desc&page=1&limit=5 200 4ms 79e6ec9a-73c6-411e-a4d8-b26e96a11c5f
+[2026-12-23T05:01:05.348Z] GET /api/workouts?search=&type=cardio&sort=durationMin&order=desc&page=1&limit=5 200 3ms e610da20-6feb-4475-82c6-9770f20d76dc
+[2026-12-23T05:01:05.361Z] GET /api/workouts?search=&type=&sort=durationMin&order=desc&page=1&limit=5 200 5ms 59b8562a-686f-44d1-92b5-0d147704e01e
+[2026-12-23T05:01:05.376Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 6ms 329f8a4a-d701-488c-aba7-2074c7f3f8af
+[2026-12-23T05:01:05.512Z] POST /api/workouts 201 12ms 81516cd3-3426-46de-b87d-4a7d78f0fcbe
+[2026-12-23T05:01:05.521Z] GET /api/workouts/stats 200 4ms ee00b268-56c3-4902-b00d-c7b199260ebf
+[2026-12-23T05:01:05.531Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 4ms 948b9981-cae7-4cd4-b462-9c4f71e1def0
+[2026-12-23T05:01:05.583Z] GET /api/workouts/69879539-73ae-4abd-864e-edc66de82f62 200 4ms 4b6e42f7-54a7-4fc7-9ef2-f04ee8da83bc
+[2026-12-23T05:01:05.672Z] PUT /api/workouts/69879539-73ae-4abd-864e-edc66de82f62 200 8ms b51fb48d-178c-461d-8aa5-1bc370ea2d0d
+[2026-12-23T05:01:05.680Z] GET /api/workouts/stats 200 3ms 17355863-5059-4a17-8871-400b57f3268a
+[2026-12-23T05:01:05.685Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 2ms 06ed1732-4346-4154-9e7e-c95556324d79
+[2026-12-23T05:01:05.751Z] GET /api/workouts/69879539-73ae-4abd-864e-edc66de82f62 200 3ms 450245d3-ed47-4c48-8bd7-25afc0a88e0c
+[2026-12-23T05:01:05.951Z] POST /api/workouts/69879539-73ae-4abd-864e-edc66de82f62/repeat 409 4ms b5e62500-9d0b-42ac-914e-43ecf993dac7
+[2026-12-23T05:01:06.037Z] POST /api/workouts/69879539-73ae-4abd-864e-edc66de82f62/repeat 201 7ms 58470063-3e79-4940-a51e-ce986e0b4691
+[2026-12-23T05:01:06.048Z] GET /api/workouts/stats 200 3ms 886ecad7-36d3-4ffa-99a1-76fffebf6df8
+[2026-12-23T05:01:06.053Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 2ms 7517edec-a5f7-4a8c-89d5-c2c267b73165
+[2026-12-23T05:01:06.134Z] DELETE /api/workouts/cf4a06fd-232b-4921-9aed-387900820d3d 204 12ms 91e00847-501d-4cde-a0b0-5d6a6abad93a
+[2026-12-23T05:01:06.146Z] GET /api/workouts/stats 200 6ms 3f9bd722-3e4b-40a2-9c7e-ed921822e3cc
+[2026-12-23T05:01:06.160Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 9ms ca4a4d4b-9589-44d4-a5b1-70d0d7312354
+[2026-12-23T05:01:06.230Z] DELETE /api/workouts/69879539-73ae-4abd-864e-edc66de82f62 204 12ms 01d45f56-2512-41a4-b41a-bf74c5bec392
+[2026-12-23T05:01:06.237Z] GET /api/workouts/stats 200 4ms 5d29b9a7-4d14-40ae-bca3-1dcf19d100b2
+[2026-12-23T05:01:06.245Z] GET /api/workouts?search=&type=&sort=date&order=desc&page=1&limit=5 200 2ms 5c3fc92f-2ac7-40d2-835d-356ff9caf771
+[2026-12-23T05:01:06.546Z] GET /api/workouts?type=cardio&search=run&sort=durationMin&order=desc&page=1&limit=5 200 6ms 67a3507c-a701-4da5-aaf3-8659442875e2
+[2026-12-23T05:06:45.739Z] GET /api/workouts?type=cardio&search=run&sort=durationMin&order=desc&page=1&limit=5 200 54ms 7feb5413-1c66-487d-b3f4-c379587fc4a1
+[2026-12-23T05:06:45.783Z] GET /api/workouts/stats 200 8ms cd0ae9c0-b29b-42f0-8ce0-fc2b559efb5f
+[2026-12-23T05:06:46.529Z] PATCH /api/workouts/w-101 400 30ms 08106485-0373-4619-ab6a-e7062279cb34
+[2026-12-23T05:06:46.536Z] POST /api/workouts/w-101/repeat 409 4ms 051264ee-389e-4f0d-9659-b0c05baefc1a
